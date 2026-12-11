@@ -1,0 +1,8 @@
+{
+  "name": "Copy Bio",
+  "description": "Adds a Copy button under a user's bio that copies the bio text.",
+  "authors": [{ "name": "me" }],
+  "main": "index.js",
+  "hash": "v1",
+  "vendetta": { "icon": "ic_message_copy" }
+}
