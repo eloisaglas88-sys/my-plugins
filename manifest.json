@@ -1,0 +1,9 @@
+{
+  "name": "Copy Bio",
+  "description": "Copy bio, download avatar and banner from user profiles.",
+  "authors": [{ "name": "me" }],
+  "main": "index.js",
+  "hash": "v3",
+  "vendetta": { "icon": "ic_message_copy" }
+}py" }
+}
